@@ -30,8 +30,13 @@ public class DSA07 {
         System.out.println("Number " +num+ " has " +count+ " digits");
         if(count%2==0){
             evenDigits.add(num);
+            System.out.println("Number has even count "); 
         }
-        System.out.println("Number has even count " +evenDigits); 
+        else{
+            System.out.println("Number has odd count"); 
+
+        }
+        
 
 
         }

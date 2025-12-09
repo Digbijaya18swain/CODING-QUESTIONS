@@ -6,7 +6,7 @@ public class Prac05 {
     public static boolean isPrime(int num){
 
         if(num==2){
-          return false;
+          return true;
 
         }
         if(num==0){

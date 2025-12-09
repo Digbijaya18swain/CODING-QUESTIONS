@@ -5,7 +5,7 @@ public class DSA08 {
     public static void main(String arg[]) {
         int[][] arr = {
             {12, 1, 3},
-            {23, 21, 2},
+            {23, 21, 2,9},
             {45, 32, 11}
         };
 

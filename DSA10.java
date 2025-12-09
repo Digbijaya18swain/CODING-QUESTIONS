@@ -7,6 +7,7 @@ public class DSA10 {
        // String str="Hello there My name is Khan";
         int target=5;
          Arrays.sort(arr);
+         
         int ans=acousticBinary(arr, target);
     
         System.out.println(Arrays.toString(arr));
